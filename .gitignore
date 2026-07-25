@@ -1,0 +1,10 @@
+# Jekyll / Bundler
+_site/
+.jekyll-cache/
+vendor/
+.bundle/
+Gemfile.lock
+
+# OS / editor
+.DS_Store
+*.swp

@@ -1,0 +1,24 @@
+# Site settings
+title: My Blog
+description: >-
+  A blogsite built with Jekyll and deployed on GitHub Pages.
+baseurl: ""          # For a PROJECT page use "/<repo-name>"; leave "" for user/org pages
+url: ""              # e.g. https://<username>.github.io  (used when deploying)
+
+# Build settings
+theme: minima
+markdown: kramdown
+plugins:
+  - jekyll-feed
+
+# Feed plugin
+footer_links:
+  - label: "GitHub"
+    href: "https://github.com/"
+
+# Exclude from processing
+exclude:
+  - .github
+  - README.md
+  - Gemfile
+  - Gemfile.lock
